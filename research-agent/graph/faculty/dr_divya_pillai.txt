@@ -1,0 +1,22 @@
+Name: Dr. Divya Pillai
+Designation: Associate Professor
+Department: Information Technology
+
+Research Areas: Blockchain, Distributed Ledger Technology, Smart Contracts, Decentralized Identity
+
+Current Projects:
+- Smart-contract-based supply chain traceability platform
+- Decentralized identity management using zero-knowledge proofs
+- Scalability analysis of consensus protocols for permissioned blockchains
+
+Selected Publications:
+- Pillai, D. et al. (2024). "Zero-Knowledge Proofs for Decentralized Identity Systems." IEEE Blockchain.
+- Pillai, D., & Reddy, S. (2023). "Securing Smart Contracts Against Reentrancy Attacks." ACM Blockchain Conference.
+- Pillai, D. (2021). "Consensus Protocol Scalability in Permissioned Blockchains." IEEE Access.
+
+Email: divya.pillai@university.edu
+Office: Block F, Room 108
+
+Skills: Solidity, Hyperledger Fabric, Ethereum, Zero-Knowledge Proofs, Smart Contract Auditing
+
+Keywords: blockchain, distributed ledger, smart contracts, decentralized identity, consensus protocols, supply chain

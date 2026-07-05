@@ -1,0 +1,22 @@
+Name: Dr. Karthik Iyer
+Designation: Professor
+Department: Computer Science and Engineering
+
+Research Areas: Deep Learning, Generative AI, Diffusion Models, Representation Learning
+
+Current Projects:
+- Diffusion-model-based synthetic medical image generation for data augmentation
+- Self-supervised representation learning for low-label-availability domains
+- Efficient fine-tuning (LoRA, QLoRA) of large generative models
+
+Selected Publications:
+- Iyer, K. et al. (2024). "Diffusion Models for Synthetic Medical Imaging." MICCAI.
+- Iyer, K., & Nair, M. (2023). "Self-Supervised Pretraining for Low-Label Domains." ICML.
+- Iyer, K. (2022). "Parameter-Efficient Fine-Tuning of Foundation Models." NeurIPS.
+
+Email: karthik.iyer@university.edu
+Office: Block C, Room 402
+
+Skills: Python, PyTorch, Diffusers, LoRA/QLoRA, Distributed GPU Training, Generative Modeling
+
+Keywords: deep learning, generative AI, diffusion models, representation learning, fine-tuning, synthetic data

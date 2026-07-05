@@ -1,0 +1,22 @@
+Name: Dr. Meera Nair
+Designation: Assistant Professor
+Department: Computer Science and Engineering
+
+Research Areas: Machine Learning, Time Series Forecasting, Anomaly Detection, Explainable AI
+
+Current Projects:
+- Interpretable anomaly detection for industrial IoT sensor networks
+- Probabilistic time-series forecasting for energy demand prediction
+- SHAP-based explainability toolkit for tree-ensemble models
+
+Selected Publications:
+- Nair, M. et al. (2024). "Explainable Anomaly Detection for Sensor Networks." KDD.
+- Nair, M., & Iyer, K. (2023). "Probabilistic Forecasting with Bayesian Neural Networks." NeurIPS Workshop.
+- Nair, M. (2021). "A Comparative Study of SHAP and LIME for Model Interpretability." AAAI.
+
+Email: meera.nair@university.edu
+Office: Block D, Room 105
+
+Skills: Python, scikit-learn, XGBoost, SHAP, Bayesian Modeling, Time Series Analysis
+
+Keywords: machine learning, anomaly detection, forecasting, explainable AI, interpretability, IoT sensors

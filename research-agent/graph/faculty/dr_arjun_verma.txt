@@ -1,0 +1,22 @@
+Name: Dr. Arjun Verma
+Designation: Assistant Professor
+Department: Computer Science and Engineering
+
+Research Areas: Data Mining, Graph Mining, Recommender Systems, Social Network Analysis
+
+Current Projects:
+- Graph-based fraud detection in financial transaction networks
+- Session-based recommender systems for e-commerce platforms
+- Community detection algorithms for large-scale social networks
+
+Selected Publications:
+- Verma, A. et al. (2024). "Graph Neural Networks for Financial Fraud Detection." KDD.
+- Verma, A., & Krishnan, L. (2023). "Scalable Session-Based Recommendation on Cloud Infrastructure." RecSys.
+- Verma, A. (2022). "Community Detection in Dynamic Social Graphs." WWW.
+
+Email: arjun.verma@university.edu
+Office: Block D, Room 315
+
+Skills: Python, Neo4j, PyTorch Geometric, Spark, Graph Algorithms, Recommender Systems
+
+Keywords: data mining, graph mining, recommender systems, social network analysis, fraud detection, community detection

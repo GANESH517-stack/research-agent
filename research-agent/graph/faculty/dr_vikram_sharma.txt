@@ -1,0 +1,22 @@
+Name: Dr. Vikram Sharma
+Designation: Professor
+Department: Computer Science and Engineering
+
+Research Areas: Computer Vision, Knowledge Graphs, Scene Understanding, Visual Question Answering
+
+Current Projects:
+- Constructing knowledge graphs from surveillance video streams
+- Multimodal visual question answering for autonomous inspection robots
+- 3D scene reconstruction using neural radiance fields (NeRF)
+
+Selected Publications:
+- Sharma, V. et al. (2024). "Knowledge-Graph-Grounded Visual Question Answering." CVPR.
+- Sharma, V., & Rao, A. (2023). "Linking Visual Entities to Structured Knowledge Bases." IEEE TPAMI.
+- Sharma, V. (2022). "Neural Radiance Fields for Industrial Scene Reconstruction." ECCV Workshop.
+
+Email: vikram.sharma@university.edu
+Office: Block C, Room 310
+
+Skills: Python, OpenCV, PyTorch, Neo4j, 3D Reconstruction, Graph Neural Networks
+
+Keywords: computer vision, knowledge graphs, VQA, scene understanding, NeRF, robotics perception

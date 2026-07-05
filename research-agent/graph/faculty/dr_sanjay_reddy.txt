@@ -1,0 +1,22 @@
+Name: Dr. Sanjay Reddy
+Designation: Professor
+Department: Computer Science and Engineering
+
+Research Areas: Cyber Security, Network Intrusion Detection, Malware Analysis, Zero-Trust Architecture
+
+Current Projects:
+- Deep-learning-based intrusion detection for IoT and edge networks
+- Adversarial robustness testing of ML-based malware classifiers
+- Zero-trust access control frameworks for hybrid cloud environments
+
+Selected Publications:
+- Reddy, S. et al. (2024). "Deep Learning for Intrusion Detection in IoT Networks." IEEE Transactions on Network and Service Management.
+- Reddy, S., & Menon, P. (2023). "Securing LoRaWAN Sensor Networks Against Spoofing Attacks." ACM CCS Workshop.
+- Reddy, S. (2022). "Adversarial Robustness of Malware Classification Models." USENIX Security.
+
+Email: sanjay.reddy@university.edu
+Office: Block D, Room 220
+
+Skills: Python, Snort, Wireshark, Adversarial ML, Cloud Security, Penetration Testing
+
+Keywords: cyber security, intrusion detection, malware analysis, zero-trust, network security, adversarial robustness

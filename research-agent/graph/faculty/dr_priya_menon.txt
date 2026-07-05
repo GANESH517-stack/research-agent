@@ -1,0 +1,22 @@
+Name: Dr. Priya Menon
+Designation: Associate Professor
+Department: Electronics and Communication Engineering
+
+Research Areas: Internet of Things (IoT), Edge Computing, Wireless Sensor Networks, Smart Agriculture
+
+Current Projects:
+- Low-power edge inference for smart agriculture soil-monitoring sensors
+- LoRaWAN-based wireless sensor network for rural water quality monitoring
+- Federated learning across resource-constrained edge IoT devices
+
+Selected Publications:
+- Menon, P. et al. (2024). "Federated Learning on Resource-Constrained Edge Devices." IEEE IoT Journal.
+- Menon, P., & Reddy, S. (2023). "LoRaWAN Networks for Rural Water Quality Monitoring." IEEE Sensors.
+- Menon, P. (2021). "Energy-Efficient Edge Inference for Smart Agriculture." ACM SenSys.
+
+Email: priya.menon@university.edu
+Office: Block E, Room 118
+
+Skills: Embedded C, Python, TinyML, LoRaWAN, Edge Computing, Sensor Network Design
+
+Keywords: IoT, edge computing, wireless sensor networks, smart agriculture, federated learning, embedded systems

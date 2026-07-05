@@ -1,0 +1,22 @@
+Name: Dr. Latha Krishnan
+Designation: Associate Professor
+Department: Information Technology
+
+Research Areas: Cloud Computing, Distributed Systems, Container Orchestration, Serverless Architectures
+
+Current Projects:
+- Auto-scaling policies for Kubernetes-based microservice deployments
+- Cost-optimized serverless scheduling for scientific computing workloads
+- Multi-cloud orchestration framework for disaster-resilient applications
+
+Selected Publications:
+- Krishnan, L. et al. (2024). "Predictive Auto-Scaling for Kubernetes Microservices." IEEE Cloud.
+- Krishnan, L., & Verma, A. (2023). "Cost-Aware Serverless Scheduling for Scientific Workflows." ACM SoCC.
+- Krishnan, L. (2021). "Multi-Cloud Orchestration for Disaster Resilience." IEEE Transactions on Cloud Computing.
+
+Email: latha.krishnan@university.edu
+Office: Block F, Room 201
+
+Skills: Kubernetes, Docker, AWS, Terraform, Serverless Frameworks, Distributed Systems Design
+
+Keywords: cloud computing, distributed systems, Kubernetes, serverless, container orchestration, multi-cloud

@@ -1,0 +1,22 @@
+Name: Dr. Ananya Rao
+Designation: Associate Professor
+Department: Computer Science and Engineering
+
+Research Areas: Natural Language Processing, Large Language Models, Conversational AI, Low-Resource Language Modeling
+
+Current Projects:
+- Building instruction-tuned LLMs for Indian regional languages
+- Retrieval-Augmented Generation for legal document summarization
+- Hallucination detection in generative language models
+
+Selected Publications:
+- Rao, A. et al. (2024). "Low-Resource Fine-Tuning Strategies for Multilingual LLMs." ACL Workshop on NLP for Under-Represented Languages.
+- Rao, A., & Iyer, K. (2023). "Retrieval-Augmented Summarization of Long Legal Texts." EMNLP Findings.
+- Rao, A. (2022). "Survey of Hallucination Mitigation Techniques in Generative Models." Journal of AI Research.
+
+Email: ananya.rao@university.edu
+Office: Block C, Room 214
+
+Skills: Python, PyTorch, HuggingFace Transformers, LangChain, Prompt Engineering, Distributed Training
+
+Keywords: NLP, LLMs, RAG, conversational agents, multilingual models, text summarization, hallucination detection

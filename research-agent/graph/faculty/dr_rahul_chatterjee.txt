@@ -1,0 +1,22 @@
+Name: Dr. Rahul Chatterjee
+Designation: Professor
+Department: Computer Science and Engineering
+
+Research Areas: Software Engineering, Data Science, MLOps, Automated Software Testing
+
+Current Projects:
+- Automated test-case generation using large language models
+- MLOps pipelines for continuous model retraining and monitoring
+- Empirical studies of technical debt in large open-source codebases
+
+Selected Publications:
+- Chatterjee, R. et al. (2024). "LLM-Assisted Automated Test Case Generation." ICSE.
+- Chatterjee, R., & Iyer, K. (2023). "MLOps Pipelines for Continuous Model Monitoring." IEEE Software.
+- Chatterjee, R. (2021). "An Empirical Study of Technical Debt in Open-Source Projects." ESEM.
+
+Email: rahul.chatterjee@university.edu
+Office: Block C, Room 501
+
+Skills: Python, Java, CI/CD, MLflow, Software Testing Frameworks, Static Analysis Tools
+
+Keywords: software engineering, data science, MLOps, automated testing, technical debt, CI/CD
